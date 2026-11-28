@@ -33,7 +33,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       color: Colors.grey[300],
                       image: const DecorationImage(
                       image: NetworkImage(
-                        'https://picsum.photos/seed/profile_cover/800/400',
+                        'https://i.pinimg.com/736x/1e/59/e0/1e59e079b0e92b6846676f3905217ebd.jpg',
                       ),                    
                       fit: BoxFit.cover
                     )
@@ -51,7 +51,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           child: CircleAvatar(
                             radius: 45,
                             backgroundImage: NetworkImage(
-                              'https://i.redd.it/vxjoya9vcd842.jpg',
+                              'https://github.com/hzkiahm/magalona_mobprog/blob/main/assets/icons/hm.png?raw=true',
                             ),
                           ),
                         ),

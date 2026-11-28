@@ -1,5 +1,4 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:magalona_mobprog/widgets/custom_button.dart';
 import 'package:magalona_mobprog/widgets/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
 

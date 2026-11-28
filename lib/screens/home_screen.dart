@@ -23,12 +23,12 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(
         shadowColor: fbTextColorWhite,
         elevation: 2,
+        centerTitle: false,
         title: _selectedIndex == 0
             ? CustomText(
                 text: 'ScrollOfDoom',
                 fontSize: ScreenUtil().setSp(25),
                 color:fbDarkPrimary,
-                fontFamily: 'Klavika',
                 fontWeight: FontWeight.w700,
               )
             : _selectedIndex == 1
@@ -40,7 +40,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     fontWeight: FontWeight.w700,
                   )
                 : CustomText(
-                    text: 'The Suspect',
+                    text: 'Hezekiah Magalona',
                     fontSize: ScreenUtil().setSp(25),
                     color: fbDarkPrimary,
                     fontFamily: 'Klavika',

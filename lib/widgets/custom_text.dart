@@ -25,7 +25,7 @@ class CustomText extends StatelessWidget {
   Widget build(BuildContext context) {
     return Text(
       text,
-      textAlign: textAlign,
+      textAlign: TextAlign.start,
       style: TextStyle(
         fontSize: fontSize,
         color: color,
