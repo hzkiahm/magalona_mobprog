@@ -26,7 +26,7 @@ class MainApp extends StatelessWidget {
             "/newsfeed": (context) => const NewsfeedScreen(),
             "/home": (context) => const HomeScreen(),
             "/notifications": (context) => const NotificationScreen(),
-            "/profile": (context) => const ProfileScreen(), // Add this line
+            "/profile": (context) => const ProfileScreen(), 
           },
         );
       },

@@ -3,7 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:magalona_mobprog/constant.dart';
 import 'package:magalona_mobprog/widgets/custom_text.dart';
 
-class NewsfeedCard extends StatefulWidget {
+class PostCard extends StatefulWidget {
   final String userName;
   final String postContent;
   final String date;
@@ -11,8 +11,9 @@ class NewsfeedCard extends StatefulWidget {
   final bool hasImage;
   final String? postImage;
   final String profileImage;
+  final String avatarImage;
 
-  const NewsfeedCard({
+  const PostCard({
     super.key,
     required this.userName,
     required this.postContent,
@@ -21,12 +22,13 @@ class NewsfeedCard extends StatefulWidget {
     required this.hasImage,
     required this.profileImage,
     this.postImage,
+    required this.avatarImage,
   });
 
   @override
-  State<NewsfeedCard> createState() => _NewsfeedCardState();
+  State<PostCard> createState() => _PostCardState();
 }
-class _NewsfeedCardState extends State<NewsfeedCard> {
+class _PostCardState extends State<PostCard> {
   late int _likeCount;
   bool _isLiked = false;
 

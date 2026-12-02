@@ -1,4 +1,4 @@
-import 'package:magalona_mobprog/widgets/notification_widget.dart';
+import 'package:magalona_mobprog/widgets/custom_info.dart';
 import 'package:material_ui/material_ui.dart';
 
 class NotificationScreen extends StatefulWidget {
@@ -13,75 +13,84 @@ class _NotificationScreenState extends State<NotificationScreen> {
   Widget build(BuildContext context) {
     return ListView(
       children: const [
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Phoebe Bridgers', 
-            profileImage: 'assets/icons/pb.png',
+            profileImage: 'assets/icons/pb.png', 
+            avatarImage: '',
           ), 
           Divider(),
-          NotificationWidget(
+          CustomInfo(
             description: 'Commented on your post',
             post: '"never goin back!"',
             name: 'Phoebe Bridgers', 
             profileImage: 'assets/icons/pb.png',
+            avatarImage: '',
           ), 
           Divider(),
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Gergia Lee', 
             profileImage: 'assets/icons/gl.png',
+            avatarImage: '',
           ), 
           Divider(),
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Val Cat', 
             profileImage: 'assets/icons/ag.png',
+            avatarImage: '',
           ), 
           Divider(),
-          
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Claire Elizabeth Dela Cruz', 
             profileImage: 'assets/icons/c.png',
+            avatarImage: '',
           ), 
           Divider(),
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Noah Fence', 
             profileImage: 'assets/icons/dh.png',
+            avatarImage: '',
           ), 
           Divider(),
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Fleabag', 
             profileImage: 'assets/icons/f.png',
+            avatarImage: '',
           ), 
           Divider(),
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Mike Drop', 
             profileImage: 'assets/icons/m.png',
+            avatarImage: '',
           ), 
           Divider(),
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Bruha Ni Goy', 
             profileImage: 'assets/icons/lb.png',
+            avatarImage: '',
           ), 
           Divider(),
-          NotificationWidget(
+          CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
             name: 'Marklyn Monroe Jackstone', 
             profileImage: 'assets/icons/vg.png',
+            avatarImage: '',
           ), 
           Divider(),
         ],
