@@ -18,7 +18,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Phoebe Bridgers', 
             profileImage: 'assets/icons/pb.png', 
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
@@ -26,7 +25,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Phoebe Bridgers', 
             profileImage: 'assets/icons/pb.png',
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
@@ -34,15 +32,13 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Gergia Lee', 
             profileImage: 'assets/icons/gl.png',
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
             description: 'Reacted on your post',
             post: '"never goin back!"',
-            name: 'Val Cat', 
+            name: 'Cat Val', 
             profileImage: 'assets/icons/ag.png',
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
@@ -50,7 +46,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Claire Elizabeth Dela Cruz', 
             profileImage: 'assets/icons/c.png',
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
@@ -58,7 +53,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Noah Fence', 
             profileImage: 'assets/icons/dh.png',
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
@@ -66,7 +60,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Fleabag', 
             profileImage: 'assets/icons/f.png',
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
@@ -74,7 +67,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Mike Drop', 
             profileImage: 'assets/icons/m.png',
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
@@ -82,7 +74,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Bruha Ni Goy', 
             profileImage: 'assets/icons/lb.png',
-            avatarImage: '',
           ), 
           Divider(),
           CustomInfo(
@@ -90,7 +81,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
             post: '"never goin back!"',
             name: 'Marklyn Monroe Jackstone', 
             profileImage: 'assets/icons/vg.png',
-            avatarImage: '',
           ), 
           Divider(),
         ],

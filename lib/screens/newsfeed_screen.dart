@@ -18,7 +18,6 @@ class NewsfeedScreen extends StatelessWidget {
             numOfLikes: 7, 
             profileImage: 'assets/icons/hm.png', 
             hasImage: false,
-            avatarImage: '',
           ), 
           PostCard(
             userName: 'Phoebe Bridgers',
@@ -27,7 +26,6 @@ class NewsfeedScreen extends StatelessWidget {
             numOfLikes: 142,
             hasImage: true,
             profileImage: 'assets/icons/pb.png',
-            avatarImage: '',
           ), 
           PostCard(
             userName: 'Claire Elizabeth Dela Cruz',
@@ -36,7 +34,6 @@ class NewsfeedScreen extends StatelessWidget {
             numOfLikes: 34,
             hasImage: false,
             profileImage: 'assets/icons/c.png',
-            avatarImage: '',
           ), 
           PostCard(
             userName: 'Cat Val',
@@ -45,7 +42,6 @@ class NewsfeedScreen extends StatelessWidget {
             numOfLikes: 98,
             hasImage: false,
             profileImage: 'assets/icons/ag.png',
-            avatarImage: '',
           ),  
           PostCard(
             userName: 'Georgia Lee',
@@ -55,7 +51,6 @@ class NewsfeedScreen extends StatelessWidget {
             hasImage: true,
             postImage: 'assets/images/nu.png',
             profileImage: 'assets/icons/gl.png',
-            avatarImage: '',
           ), 
           PostCard(
             userName: 'Noah Fence',
@@ -64,7 +59,6 @@ class NewsfeedScreen extends StatelessWidget {
             numOfLikes: 23,
             hasImage: false,
             profileImage: 'assets/icons/dh.png',
-            avatarImage: '',
           ), 
           PostCard(
             userName: 'Fleabag',
@@ -73,7 +67,6 @@ class NewsfeedScreen extends StatelessWidget {
             numOfLikes: 0,
             hasImage: false,
             profileImage: 'assets/icons/f.png',
-            avatarImage: '',
           ),
           PostCard(
             userName: 'Mike Drop',
@@ -83,7 +76,6 @@ class NewsfeedScreen extends StatelessWidget {
             hasImage: true,
             postImage: 'assets/images/lappy.png',
             profileImage: 'assets/icons/m.png',
-            avatarImage: '',
           ),
           PostCard(
             userName: 'Bruha Ni Goy',
@@ -93,7 +85,6 @@ class NewsfeedScreen extends StatelessWidget {
             hasImage: true,
             postImage: 'assets/images/train.png',
             profileImage: 'assets/icons/lb.png',
-            avatarImage: '',
           ),
           PostCard(
             userName: 'Marklyn Monroe Jackstone',
@@ -103,7 +94,6 @@ class NewsfeedScreen extends StatelessWidget {
             hasImage: true,
             postImage: 'assets/images/girlie.png',
             profileImage: 'assets/icons/vg.png',
-            avatarImage: '',
           ),
       ],
     ),

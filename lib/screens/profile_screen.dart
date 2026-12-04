@@ -33,7 +33,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       color: Colors.grey[300],
                       image: const DecorationImage(
                       image: NetworkImage(
-                        'https://i.pinimg.com/736x/1e/59/e0/1e59e079b0e92b6846676f3905217ebd.jpg',
+                        'https://i.pinimg.com/736x/6d/81/23/6d8123582122c8680d217fef5453ce9a.jpg',
                       ),                    
                       fit: BoxFit.cover
                     )
@@ -60,7 +60,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           right: 0,
                           child: Container(
                             decoration: BoxDecoration(
-                              color: Colors.blue,
+                              color: const Color.fromARGB(255, 76, 135, 53),
                               shape: BoxShape.circle,
                               border: Border.all(color: Colors.white, width: 2),
                             ),
@@ -90,7 +90,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       Row(
                         children: [
                           CustomText(
-                            text: '3k',
+                            text: '453',
                             fontSize: ScreenUtil().setSp(15),
                             color: Colors.black,
                             fontWeight: FontWeight.bold,
@@ -99,18 +99,18 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           CustomText(
                             text: 'Followers',
                             fontSize: ScreenUtil().setSp(15),
-                            color: Colors.grey,
+                            color: const Color.fromARGB(255, 54, 52, 52),
                             fontWeight: FontWeight.w100,
                           ),
                           SizedBox(width: ScreenUtil().setWidth(20)),
                           Icon(
                             Icons.circle,
                             size: ScreenUtil().setSp(5),
-                            color: Colors.grey,
+                            color: const Color.fromARGB(255, 100, 97, 97),
                           ),
                           SizedBox(width: ScreenUtil().setWidth(20)),
                           CustomText(
-                            text: '500',
+                            text: '232',
                             fontSize: ScreenUtil().setSp(15),
                             color: Colors.black,
                             fontWeight: FontWeight.bold,
@@ -119,7 +119,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           CustomText(
                             text: 'Following',
                             fontSize: ScreenUtil().setSp(15),
-                            color: Colors.grey,
+                            color: const Color.fromARGB(255, 54, 52, 52),
                             fontWeight: FontWeight.w100,
                           ),  
                         ],
@@ -187,31 +187,28 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     return Column(
                       children: [
                         PostCard(
-                          userName: 'Victor Von Doom',
-                          postContent: 'Exploring the mysteries of the multiverse!',
-                          date: 'Today at 10:30 AM',
-                          numOfLikes: 1200, 
-                          avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
+                          userName: 'Hezekiah Magalona',
+                          postContent: 'never goin back!',
+                          date: '2 hours ago',
+                          numOfLikes: 7, 
                           hasImage: false, 
-                          profileImage: '',             
+                          profileImage: 'assets/icons/hm.png',             
                         ),
                         PostCard(
-                          userName: 'Victor Von Doom',
+                          userName: 'Hezekiah Magalona',
                           postContent: 'Unveiling the secrets of time travel!',
-                          date: 'Yesterday at 3:45 PM',
-                          numOfLikes: 850, 
-                          avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
+                          date: 'Yesterday at 2:45 AM',
+                          numOfLikes: 23, 
                           hasImage: false, 
-                          profileImage: '',          
+                          profileImage: 'assets/icons/hm.png',      
                         ),
                         PostCard(
-                          userName: 'Victor Von Doom',
+                          userName: 'Hezekiah Magalona',
                           postContent: 'Mastering the art of interdimensional diplomacy!',
-                          date: '2 days ago at 1:15 PM',
-                          numOfLikes: 950, 
-                          avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
+                          date: '2 days ago at 12:43 AM',
+                          numOfLikes: 12, 
                           hasImage: false, 
-                          profileImage: '',          
+                          profileImage: 'assets/icons/hm.png',          
                         ),
                       ],
                     );
@@ -225,21 +222,18 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         post: "King of Latvernia",
                         description: "Ruler of the nation of Latvernia",
                         avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
-                        profileImage: '',
                         ),
                         CustomInfo(
                         name:'Education',
                         post: "Doctorate in Science",
                         description: "Studied at Empire State University",
                         avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
-                        profileImage: '',
                         ),
                         CustomInfo(
                         name:'Hobbies',
                         post: "Inventing and experimenting",
                         description: "Passionate about scientific research and innovation",
                         avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
-                        profileImage: '',
                         ),
                     ],
                   );
@@ -253,21 +247,28 @@ class _ProfileScreenState extends State<ProfileScreen> {
                    crossAxisCount: 2,
                    children: <Widget> [
                     Image.network( 
-                    'https://picsum.photos/seed/photo1/200/200', 
+                    'https://github.com/hzkiahm/magalona_mobprog/blob/firstbranch/assets/images/PHO00215.JPG?raw=true', 
                     fit: BoxFit.cover,
                     ),
                     Container(
                       padding: const EdgeInsets.all(8),
-                      color: Colors.teal[100],
+                      color: const Color.fromARGB(255, 165, 187, 65),
                       child: Image.network(
-                      'https://picsum.photos/seed/photo2/200/200',
+                      'https://github.com/hzkiahm/magalona_mobprog/blob/firstbranch/assets/images/PHO00192.JPG?raw=true',
                     ),
                     ),
                     Container(
                       padding: const EdgeInsets.all(8),
-                      color: Colors.teal[200],
+                      color: const Color.fromARGB(255, 165, 187, 65),
                       child: Image.network(
-                      'https://picsum.photos/seed/photo3/200/200',
+                      'https://github.com/hzkiahm/magalona_mobprog/blob/firstbranch/assets/images/PHO00186.JPG?raw=true',
+                    ),
+                    ),
+                    Container(
+                      padding: const EdgeInsets.all(8),
+                      color: const Color.fromARGB(255, 165, 187, 65),
+                      child: Image.network(
+                      'https://github.com/hzkiahm/magalona_mobprog/blob/firstbranch/assets/images/PHO00184.JPG?raw=true',
                     ),
                     ),
                    ]  

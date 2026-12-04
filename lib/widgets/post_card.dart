@@ -20,9 +20,9 @@ class PostCard extends StatefulWidget {
     required this.date,
     required this.numOfLikes,
     required this.hasImage,
-    required this.profileImage,
+    this.profileImage = '',
     this.postImage,
-    required this.avatarImage,
+    this.avatarImage = '',
   });
 
   @override

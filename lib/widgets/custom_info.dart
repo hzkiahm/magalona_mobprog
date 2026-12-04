@@ -8,8 +8,8 @@ class CustomInfo extends StatelessWidget {
     required this.name,
     required this.post,
     required this.description,
-    required this.profileImage, 
-    required this.avatarImage,
+    this.profileImage = '', 
+    this.avatarImage = '',
   });
 
   final String name;
