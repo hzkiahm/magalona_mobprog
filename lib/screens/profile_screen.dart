@@ -33,7 +33,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       color: Colors.grey[300],
                       image: const DecorationImage(
                       image: NetworkImage(
-                        'https://i.pinimg.com/736x/6d/81/23/6d8123582122c8680d217fef5453ce9a.jpg',
+                        'https://github.com/hzkiahm/magalona_mobprog/blob/magalona_laboratory_3A/assets/images/cover.png?raw=true',
                       ),                    
                       fit: BoxFit.cover
                     )
@@ -238,22 +238,22 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   return Column(
                     children: [
                       CustomInfo(
-                        name:'Works',
-                        post: "King of Latvernia",
-                        description: "Ruler of the nation of Latvernia",
-                        profileImage: 'assets/icons/hm.png',
-                        ),
-                        CustomInfo(
-                        name:'Education',
-                        post: "Doctorate in Science",
-                        description: "Studied at Empire State University",
-                        profileImage: 'assets/icons/hm.png',
-                        ),
-                        CustomInfo(
                         name:'Hobbies',
-                        post: "Inventing and experimenting",
-                        description: "Passionate about scientific research and innovation",
-                        profileImage: 'assets/icons/hm.png',
+                        post: "things i like to do",
+                        description: "everything",
+                        profileImage: 'assets/images/cover.png',
+                        ),
+                        CustomInfo(
+                        name:'Music',
+                        post: "Chinese Satellite",
+                        description: "i wish i wrote it but i didnt",
+                        profileImage: 'assets/images/cover.png',
+                        ),
+                        CustomInfo(
+                        name:'Mind',
+                        post: "how soon is now",
+                        description: "???",
+                        profileImage: 'assets/images/cover.png',
                         ),
                     ],
                   );
