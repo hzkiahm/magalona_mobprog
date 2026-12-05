@@ -196,18 +196,38 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         ),
                         PostCard(
                           userName: 'Hezekiah Magalona',
-                          postContent: 'Unveiling the secrets of time travel!',
+                          postContent: 'hello',
                           date: 'Yesterday at 2:45 AM',
                           numOfLikes: 23, 
-                          hasImage: false, 
+                          hasImage: true, 
+                          postImage: 'assets/images/PHO00192.JPG',
                           profileImage: 'assets/icons/hm.png',      
                         ),
                         PostCard(
                           userName: 'Hezekiah Magalona',
-                          postContent: 'Mastering the art of interdimensional diplomacy!',
+                          postContent: 'sapatos pang ta',
                           date: '2 days ago at 12:43 AM',
                           numOfLikes: 12, 
-                          hasImage: false, 
+                          hasImage: true, 
+                          postImage: 'assets/images/PHO00184.JPG',
+                          profileImage: 'assets/icons/hm.png',          
+                        ),
+                        PostCard(
+                          userName: 'Hezekiah Magalona',
+                          postContent: 'let the dystopian morning light pour in',
+                          date: '2 days ago at 12:43 AM',
+                          numOfLikes: 12, 
+                          hasImage: true, 
+                          postImage: 'assets/images/PHO00186.JPG',
+                          profileImage: 'assets/icons/hm.png',          
+                        ),
+                        PostCard(
+                          userName: 'Hezekiah Magalona',
+                          postContent: 'longest bridge in the world',
+                          date: '2 days ago at 12:43 AM',
+                          numOfLikes: 12, 
+                          hasImage: true, 
+                          postImage: 'assets/images/PHO00215.JPG',
                           profileImage: 'assets/icons/hm.png',          
                         ),
                       ],
@@ -221,19 +241,19 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         name:'Works',
                         post: "King of Latvernia",
                         description: "Ruler of the nation of Latvernia",
-                        avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
+                        profileImage: 'assets/icons/hm.png',
                         ),
                         CustomInfo(
                         name:'Education',
                         post: "Doctorate in Science",
                         description: "Studied at Empire State University",
-                        avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
+                        profileImage: 'assets/icons/hm.png',
                         ),
                         CustomInfo(
                         name:'Hobbies',
                         post: "Inventing and experimenting",
                         description: "Passionate about scientific research and innovation",
-                        avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed-Victor', 
+                        profileImage: 'assets/icons/hm.png',
                         ),
                     ],
                   );
@@ -250,27 +270,19 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     'https://github.com/hzkiahm/magalona_mobprog/blob/firstbranch/assets/images/PHO00215.JPG?raw=true', 
                     fit: BoxFit.cover,
                     ),
-                    Container(
-                      padding: const EdgeInsets.all(8),
-                      color: const Color.fromARGB(255, 165, 187, 65),
-                      child: Image.network(
+                      Image.network(
                       'https://github.com/hzkiahm/magalona_mobprog/blob/firstbranch/assets/images/PHO00192.JPG?raw=true',
+                      fit: BoxFit.cover,
                     ),
-                    ),
-                    Container(
-                      padding: const EdgeInsets.all(8),
-                      color: const Color.fromARGB(255, 165, 187, 65),
-                      child: Image.network(
+                    Image.network(
                       'https://github.com/hzkiahm/magalona_mobprog/blob/firstbranch/assets/images/PHO00186.JPG?raw=true',
+                      fit: BoxFit.cover,
                     ),
-                    ),
-                    Container(
-                      padding: const EdgeInsets.all(8),
-                      color: const Color.fromARGB(255, 165, 187, 65),
-                      child: Image.network(
+                    Image.network(
                       'https://github.com/hzkiahm/magalona_mobprog/blob/firstbranch/assets/images/PHO00184.JPG?raw=true',
+                      fit: BoxFit.cover,
                     ),
-                    ),
-                   ]  
+                ],
+         
                   );
                 } 
